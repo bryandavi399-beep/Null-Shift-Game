@@ -1,2 +1,5 @@
-# NULL SHIFT — V1 Alpha
-Android offline game. Test builds via GitHub Actions.
+# Maré Client Overlay
+App Android independente em Java, pacote br.mare.overlay. O projeto compila com Gradle 8.9 e JDK 17, sem wrapper. A automação em .github/workflows/build.yml compila, roda lint, verifica a assinatura e disponibiliza o APK debug.
+## No Galaxy
+Na aba Actions do repositório, abra Build Maré Overlay e a execução verde. Em Artifacts, baixe Mare-Overlay-Android. Extraia o ZIP no Meus Arquivos e abra app-debug.apk. Autorize a instalação dessa origem se o Android solicitar. Abra Maré Client, autorize aparecer sobre outros apps e volte ao aplicativo. Abra o Minecraft normalmente.
+Toque no ícone para abrir o menu ou arraste para reposicionar. O Fullbright pede brilho máximo à janela e adiciona um clareamento leve. O Android pode priorizar o brilho da janela do jogo. O X-Ray visual aplica uma tonalidade verde. A mira marca o centro da camada de tela. Recolher preserva as opções e Encerrar remove as janelas e a notificação. A posição e as opções ficam salvas para a próxima abertura.
